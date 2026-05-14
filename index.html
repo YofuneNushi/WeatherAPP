@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App - Compare Weather Worldwide</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h1>🌍 Global Weather Tracker</h1>
+            <p class="subtitle">Compare weather across different locations</p>
+        </header>
+
+        <div class="search-section">
+            <div class="search-box">
+                <input 
+                    type="text" 
+                    id="searchInput" 
+                    placeholder="Search for a city or location..."
+                    class="search-input"
+                >
+                <button id="addBtn" class="add-btn">+ Add Location</button>
+            </div>
+            <div id="suggestions" class="suggestions"></div>
+        </div>
+
+        <div class="controls">
+            <button id="clearBtn" class="clear-btn">Clear All</button>
+            <select id="tempUnit" class="temp-unit">
+                <option value="C">°C (Celsius)</option>
+                <option value="F">°F (Fahrenheit)</option>
+            </select>
+        </div>
+
+        <div class="weather-grid" id="weatherGrid">
+            <!-- Weather cards will be added here dynamically -->
+        </div>
+
+        <div id="emptyState" class="empty-state">
+            <p>🔍 Search for a city to get started</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
